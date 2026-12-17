@@ -3,7 +3,7 @@
   "duration": 60000,
   "sources": [
     {
-      "url": "https://hercledrive.pffnuv.workers.dev/0:/Nogizaka%20Skits%20Extras%20Act%201%20Vol%201%20-%20Nogizaka%20Skits%20%E2%80%93%20Eyecatch%20Collection.mp4",
+      "url": "https://hercledrive.pffnuv.workers.dev/0:/Nogizaka%20Skits%20Extras%20Act%201%20Vol%201%20-%20Unreleased%20Muchaburi%20Skit%20%E2%80%93%20Idol%20Dojo.mp4",
       "contentType": "video/mp4",
       "quality": 1080
     }
@@ -12,7 +12,7 @@
         {
             "language": "en",
             "label": "AI .ass Subtitles",
-            "url": "https://hercledrive.pffnuv.workers.dev/0:/Nogizaka%20Skits%20Extras%20Act%201%20Vol%201%20-%20Nogizaka%20Skits%20%E2%80%93%20Eyecatch%20Collection.ass",
+            "url": "https://hercledrive.pffnuv.workers.dev/0:/Nogizaka%20Skits%20Extras%20Act%201%20Vol%201%20-%20Unreleased%20Muchaburi%20Skit%20%E2%80%93%20Idol%20Dojo.ass",
             "contentType": "text/x-ass"
         }
   ]
