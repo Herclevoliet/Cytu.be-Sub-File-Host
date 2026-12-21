@@ -3,7 +3,7 @@
   "duration": 60000,
   "sources": [
     {
-      "url": "https://hercledrive.pffnuv.workers.dev/0:/2026.08.16%20-%20SokoSaku%20298.mp4",
+      "url": "https://hercledrive.pffnuv.workers.dev/0:/2020.08.30%20-%20Nogi%20Eigo%20EP%2051.mp4",
       "contentType": "video/mp4",
       "quality": 1080
     }
@@ -12,7 +12,7 @@
         {
             "language": "en",
             "label": "AI .ass Subtitles",
-            "url": "https://hercledrive.pffnuv.workers.dev/0:/2026.08.16%20-%20SokoSaku%20298.ass",
+            "url": "https://hercledrive.pffnuv.workers.dev/0:/2020.08.30%20-%20Nogi%20Eigo%20EP%2051%20AI.ass",
             "contentType": "text/x-ass"
         }
   ]
